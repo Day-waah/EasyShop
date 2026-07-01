@@ -1,0 +1,43 @@
+# Tasks
+
+- [x] Initialize Spring Boot Backend Project Structure
+  - [x] Create folder structure under `backend`
+  - [x] Write `pom.xml` with dependencies
+  - [x] Write `application.properties` with MySQL & Security config
+- [x] Implement Backend Core Layers
+  - [x] Entities (User, Product, Cart, CartItem, Order, OrderItem, WishlistItem)
+  - [x] Repositories
+  - [x] Security & JWT Infrastructure
+  - [x] Exception Handler & Custom Exceptions
+  - [x] DTOs (Request / Response payloads)
+- [x] Implement Backend Service Layer
+  - [x] Auth & User Service
+  - [x] Product Service (CRUD, paging, searching, barcode, voice commands)
+  - [x] Cart & Wishlist Service
+  - [x] Order & Payment Mock Service
+  - [x] Weight Verification Service (Tolerance-based logic)
+- [x] Implement REST Controllers
+  - [x] AuthController
+  - [x] ProductController
+  - [x] CartController & WishlistController
+  - [x] OrderController
+  - [x] VerificationController
+  - [x] AdminController (Dashboard stats)
+- [x] Seed Sample Data (create default products on startup if empty)
+- [x] Refactor React Frontend Integration
+  - [x] Create `src/lib/api.ts` API client
+  - [x] Refactor `src/hooks/useAuth.tsx`
+  - [x] Refactor `src/pages/Shop.tsx`
+  - [x] Refactor `src/pages/Cart.tsx`
+  - [x] Refactor `src/pages/Checkout.tsx`
+  - [x] Refactor `src/pages/Payment.tsx`
+  - [x] Refactor `src/pages/Profile.tsx`
+  - [x] Refactor `src/pages/AdminDashboard.tsx`
+  - [x] Refactor `src/components/SearchProductBar.tsx`
+  - [x] Refactor `src/components/Wishlist.tsx`
+  - [x] Remove Supabase files and configurations
+- [/] Verification & Testing
+  - [x] Build backend with Maven
+  - [ ] Run backend server and verify database initialization
+  - [x] Build frontend with Vite
+  - [ ] Verify frontend end-to-end integration

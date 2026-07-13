@@ -62,7 +62,7 @@ public class AuthController {
     public ResponseEntity<JwtResponse> verifyOtp(@Valid @RequestBody OtpVerifyRequest otpVerifyRequest) {
         boolean isValid = otpService.verifyOtp(otpVerifyRequest.getPhone(), otpVerifyRequest.getOtpCode());
         if (isValid) {
-            JwtResponse jwtResponse = userService.authenticatePhoneUser(otpVerifyRequest.getPhone());
+            JwtResponse jwtResponse = userService.authenticatePhoneUser(otpVerifyRequest.getPhone(), otpVerifyRequest.getName());
             return ResponseEntity.ok(jwtResponse);
         } else {
             return ResponseEntity.status(HttpStatus.UNAUTHORIZED).build();

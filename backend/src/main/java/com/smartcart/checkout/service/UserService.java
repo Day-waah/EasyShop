@@ -13,5 +13,5 @@ public interface UserService {
     User getUserById(UUID id);
     User getCurrentUser();
     JwtResponse authenticateGoogleUser(String idToken);
-    JwtResponse authenticatePhoneUser(String phone);
+    JwtResponse authenticatePhoneUser(String phone, String name);
 }

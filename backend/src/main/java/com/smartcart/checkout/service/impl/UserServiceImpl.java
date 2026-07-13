@@ -189,11 +189,12 @@ public class UserServiceImpl implements UserService {
 
     @Override
     @Transactional
-    public JwtResponse authenticatePhoneUser(String phone) {
+    public JwtResponse authenticatePhoneUser(String phone, String name) {
         User user = userRepository.findByPhone(phone).orElse(null);
         if (user == null) {
+            String displayName = (name != null && !name.trim().isEmpty()) ? name.trim() : "User_" + phone.substring(Math.max(0, phone.length() - 4));
             user = User.builder()
-                    .name("User_" + phone.substring(Math.max(0, phone.length() - 4)))
+                    .name(displayName)
                     .email(phone + "@easyshop.local") // Mock email for DB constraints
                     .phone(phone)
                     .role(Role.CUSTOMER)
